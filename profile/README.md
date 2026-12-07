@@ -21,13 +21,11 @@ Fintizan is a banking technology and consulting company founded in 2020. We help
 
 ## What we do
 
-| | |
-|---|---|
-| **Implementation** | End-to-end delivery of corporate banking, cash management and trade platforms |
-| **Customization** | Bank-specific workflows, screens and business rules |
-| **Integration** | Core banking, middleware and third-party system interfaces, API development |
-| **UAT &amp; go-live** | Test support, cut-over and production readiness |
-| **Post-go-live support** | Ongoing support and enhancements |
+- **Implementation** — end-to-end delivery of corporate banking, cash management and trade platforms
+- **Customization** — bank-specific workflows, screens and business rules
+- **Integration** — core banking, middleware and third-party system interfaces, API development
+- **UAT &amp; go-live** — test support, cut-over and production readiness
+- **Post-go-live support** — ongoing support and enhancements
 
 ## Our products
 
